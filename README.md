@@ -15,7 +15,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-Install Pytorch. In my case, I used the CUDA 13.2 build which requires a compatible NVIDIA GPU and driver.
+Install Pytorch. The CUDA 13.2 build was used in this project which requires a compatible NVIDIA GPU and driver.
 See the [PyTorch install instructions](https://pytorch.org/get-started/previous-versions/) for other platforms or builds.
 
 **CUDA 13.2**:
