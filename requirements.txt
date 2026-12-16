@@ -1,0 +1,4 @@
+# Install torch and torchvision for your hardware first. See README.md.
+numpy==2.2.6
+Pillow==11.3.0
+matplotlib==3.10.5
